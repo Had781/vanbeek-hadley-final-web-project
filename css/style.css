@@ -1,0 +1,60 @@
+:root{
+    /* Custom Overrides */
+
+    /* Colours */
+    --tc-pink: #ff0099;
+    --tc-pink-rgb: rgb(255, 0, 153);
+
+    --tc-pink-light: #FFB8E3;
+    --tc-pink-light-rgb: rgb(255, 184, 227);
+
+    --tc-pink-dark: #a32e7f;
+    --tc-pink-dark-rgb: rgb(163, 46, 127);
+
+    --tc-brown: #8f4a4a;
+    --tc-brown-rgb: rgb(143, 74, 74);
+
+    --tc-blue-light: #28d1f7;
+    --tc-blue-light-rgb: rgb(40, 209, 247);
+
+    --tc-white: #ffffff;
+    --tc-black: #000000;
+
+
+
+    /* Fonts */
+    --tc-font-display: 'Coiny', sans-serif;
+    --tc-font-body: 'Quicksand', sans-serif;
+
+
+
+
+    /* Bootstrap Overrides */
+    --bs-body-bg: var(--tc-white);
+
+    --bs-primary: var(--tc-pink);
+    --bs-primary-rgb: var(--tc-pink-rgb);
+
+}
+
+.container{
+    padding: 3em;
+}
+
+#page-header{
+    background-color: var(--tc-pink-light);
+}
+
+#Services{
+    background-color: var(--tc-pink-dark);
+}
+
+footer{
+    background-color: var(--tc-pink-light);
+}
+
+
+.btn-primary {
+    --bs-btn-color: white!important;
+    --bs-btn-bg: var(--tc-pink)!important;
+}
