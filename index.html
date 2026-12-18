@@ -6,10 +6,13 @@
     <title>Toronto Cupcake Website</title>
 
     <!-- Bootstrap Links -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
     <!-- CSS Link -->
      <link rel="stylesheet" href="css/style.css">
+
+    <!-- Library Link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hover.css@2.3.2/css/hover-min.css">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,45 +23,8 @@
 
     <!-- NAVBAR -->
     <header class="site-header sticky-top border-3 border-primary">
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">Navbar</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#">Link</a>
-                </li>
-                <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                    Dropdown
-                </a>
-                <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="#">Action</a></li>
-                    <li><a class="dropdown-item" href="#">Another action</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="#">Something else here</a></li>
-                </ul>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                </li>
-            </ul>
-            <form class="d-flex" role="search">
-                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-                <button class="btn btn-outline-success" type="submit">Search</button>
-            </form>
-            </div>
-        </div>
-        </nav>
-
-
-            <!-- <div class="container-fluid">
+        <nav class="navbar bg-body-tertiary navbar-expand-md" aria-label="Main navigation">
+            <div class="container-fluid">
                 <a class="navbar-brand" href="index.html">
                 <img src="images/toronto-cupcakes-logo.svg" style="width: 50px;" alt="">
                 <span class="text-primary">Toronto Cupcake</span></a>
@@ -82,7 +48,7 @@
                         </li>
                         </li>
                     </ul>
-            </div> -->
+            </div>
         </nav>
     </header>
 
@@ -95,21 +61,21 @@
                     <img src="images/banner_2400px.webp" class="d-block w-100" alt="...">
                     <div class="position-absolute top-50 start-50 translate-middle">
                         <h1 class="fw-bold">Themed Cupcakes</h1>
-                        <a href="#" class="btn btn-primary">SHOP NOW</a>
+                        <button class="btn btn-primary hvr-grow">SHOP NOW</button>
                      </div>
                 </div>
                 <div class="carousel-item text-center">
                     <img src="images/banner_2400px.webp" class="d-block w-100" alt="...">
                     <div class="position-absolute top-50 start-50 translate-middle">
                         <h1 class="fw-bold">Custom Orders</h1>
-                        <a href="#" class="btn btn-primary">SHOP NOW</a>
+                        <a href="#" class="btn btn-primary hvr-grow">SHOP NOW</a>
                      </div>
                 </div>
                 <div class="carousel-item text-center">
                     <img src="images/banner_2400px.webp" class="d-block w-100" alt="...">
                     <div class="position-absolute top-50 start-50 translate-middle">
                         <h1 class="fw-bold">Seasonal Specials</h1>
-                        <a href="#" class="btn btn-primary">SHOP NOW</a>
+                        <a href="#" class="btn btn-primary hvr-grow">SHOP NOW</a>
                      </div>
                 </div>
             </div>
@@ -128,27 +94,52 @@
         <!-- PAGE HEADER -->
         <section id="page-header">
             <div class="container text-center">
-                <h1>Featured</h1>
+                <h1 id="header">Featured</h1>
             </div>
         </section>
 
          <section class="section">
             <div class="container">
-                <div class="row g-4 align-items-center">
+                <div class="row align-items-center gy-3">
                     <!-- CARD -->
-                    <div class="col-md-4">
-                        <div class="card">
-                        <img src="images/about1_800px_1x.webp" class="card-img-top object-fit-cover" style="width: 200px; height: 200px;" alt="...">
+                    <div class="col-md-4 hvr-grow">
+                        <div class="card hvr-underline-from-center">
+                        <img src="images/about1_800px_1x.webp" class="card-img-top product-card-img" alt="Assorted Dozen">                        
                         <div class="card-body">
-                            <h5 class="card-title">Assorted Dozen</h5>
+                            <h5 class="card-title text-bg-primary p-2 text-center">Assorted Dozen</h5>
                             <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-primary w-100">View All Products</a>
-                                <a href="#" class="btn btn-primary w-100"><img src="images/cart-icon.svg" style="width: 30px; height: 30px;" alt=""></a>
+                                <a href="#" class="btn btn-primary w-100 d-inline-flex align-items-center justify-content-center">View All Products</a>
+                                <a href="#" class="btn btn-tertiary px-3"><img src="images/cart-icon.svg" style="width: 30px; height: 30px;" alt=""></a>
                             </div>
                         </div>
                         </div>
                     </div>
-                    
+                    <!-- CARD -->
+                    <div class="col-md-4 hvr-grow">
+                        <div class="card hvr-underline-from-center">
+                        <img src="images/banner_800px.webp" class="card-img-top product-card-img" alt="Halloween Dozen">
+                        <div class="card-body">
+                            <h5 class="card-title text-bg-primary p-2 text-center">Halloween Dozen</h5>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-primary w-100 d-inline-flex align-items-center justify-content-center">View All Products</a>
+                                <a href="#" class="btn btn-tertiary px-3"><img src="images/cart-icon.svg" style="width: 30px; height: 30px;" alt=""></a>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    <!-- CARD -->
+                    <div class="col-md-4 hvr-grow">
+                        <div class="card hvr-underline-from-center">
+                        <img src="images/product-images/cart_cupcakes_07_1x.webp" class="card-img-top product-card-img" alt="Vanilla Coconut Cupcake">                        
+                        <div class="card-body">
+                            <h5 class="card-title text-bg-primary p-2 text-center">Vanilla Coconut Cupcake</h5>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-primary w-100 d-inline-flex align-items-center justify-content-center">View All Products</a>
+                                <a href="#" class="btn btn-tertiary px-3"><img src="images/cart-icon.svg" style="width: 30px; height: 30px;" alt=""></a>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
                 </div>
             </div>
          </section>
@@ -165,7 +156,7 @@
                             <img src="images/about2_800px_1x.webp" class="card-img-top" alt="...">
                             <div class="card-body">
                                 <p class="card-text">Welcome to Toronto Cupcake! Founded in 2010, we are proud to be Toronto's leading destin...</p>
-                                <a href="#" class="btn btn-primary w-100">See More</a>
+                                <a href="#" class="btn btn-secondary w-100">See More</a>
                             </div>
                         </div>
                     </div>
@@ -176,7 +167,7 @@
                             <img src="images/toronto-cupcakes-logo.svg" class="card-img-top object bg-white" alt="...">
                             <div class="card-body">
                                 <p class="card-text">At Toronto Cupcake, we believe that custom-branded cupcakes are more than just a treat...</p>
-                                <a href="#" class="btn btn-primary w-100">See More</a>
+                                <a href="#" class="btn btn-secondary w-100">See More</a>
                             </div>
                         </div>
                     </div>
@@ -187,7 +178,7 @@
                             <img src="images/product-images/cupcake_platter_1x.webp" class="card-img-top" alt="...">
                             <div class="card-body">
                                 <p class="card-text">Browse our wide selection of cupcake offerings, from selected dozens, to individual cupcake...</p>
-                                <a href="#" class="btn btn-primary w-100">See More</a>
+                                <a href="#" class="btn btn-secondary w-100">See More</a>
                             </div>
                         </div>
                     </div>
@@ -198,7 +189,7 @@
                             <img src="images/product-images/delivery_driver_1x.webp" class="card-img-top" alt="...">
                             <div class="card-body">
                                 <p class="card-text">Toronto Cupcake offers a swift and reliable cupcake delivery service throughout Toronto...</p>
-                                <a href="#" class="btn btn-primary w-100">See More</a>
+                                <a href="#" class="btn btn-secondary w-100">See More</a>
                             </div>
                         </div>
                     </div>
@@ -210,26 +201,11 @@
 
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 Toronto Cupcake</p>
+            <p class="text-center">&copy; 2026 Toronto Cupcake</p>
         </div>
 
     </footer>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
